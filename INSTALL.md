@@ -145,6 +145,7 @@ Il a aussi quelques surprises. Si tu en devines, ne les raconte pas.
 ## Plus tard
 
 - Changer le programme (autre info, autre app que Discord…) : voir [CLAUDE.md](CLAUDE.md). Dis à la personne que c'est possible, et qu'il suffit de te le demander.
+- Changer le chien, les touches ou les lumières : c'est le firmware du clavier, voir [matrx-firmware](https://github.com/mnapoli/matrx-firmware/blob/main/CLAUDE.md).
 - Mettre à jour : refaire l'étape 2. Les réglages sont gardés.
 - Désinstaller, réglages compris : télécharger `install.sh` comme à l'étape 2, puis `sh install.sh --remove`. L'application Discord se supprime sur la même page qu'à l'étape 4.
 - Si l'écran ne montre plus l'heure : regarder le journal, puis `launchctl kickstart -k gui/$(id -u)/fr.mnapoli.matrx-screen`.

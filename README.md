@@ -18,7 +18,7 @@ curl -fsSL https://raw.githubusercontent.com/mnapoli/matrx-screen/main/INSTALL.m
 
 ## Le modifier
 
-Demander à Claude Code ce qu'on veut changer. **Claude** : tout est expliqué dans [CLAUDE.md](CLAUDE.md).
+Demander à Claude Code ce qu'on veut changer. **Claude** : tout est expliqué dans [CLAUDE.md](CLAUDE.md). Le chien, les touches et les lumières sont dans le firmware du clavier : [matrx-firmware](https://github.com/mnapoli/matrx-firmware).
 
 ## Licence
 

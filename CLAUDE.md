@@ -52,7 +52,7 @@ Sans message de type 2 pendant 5 secondes, le clavier considère que le programm
 Le dessin (le chien, les textes, les couleurs des lumières) est dans le clavier, pas ici. On peut donc :
 
 - **changer d'où viennent les infos** : par exemple l'état du micro d'une autre app que Discord, avec le type 4 ;
-- mais **pas ajouter un nouvel affichage ni changer le chien** sans changer le firmware du clavier. Il n'est pas dans ce dépôt : c'est Matthieu qui l'a.
+- mais pour **ajouter un affichage ou changer le chien**, il faut changer le firmware du clavier. Il est dans un autre dépôt, [matrx-firmware](https://github.com/mnapoli/matrx-firmware), avec son propre guide : [CLAUDE.md](https://github.com/mnapoli/matrx-firmware/blob/main/CLAUDE.md).
 
 N'envoie pas d'autres types de messages sur cette interface : l'éditeur de touches Vial s'en sert aussi, et un message inconnu pourrait changer la disposition des touches.
 
