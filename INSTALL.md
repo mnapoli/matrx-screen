@@ -136,7 +136,7 @@ Demande ensuite à la personne d'aller dans un salon vocal Discord, puis de coup
 ## 6. Lui expliquer le chien
 
 - Il gagne une croquette toutes les 300 frappes.
-- Pour s'en occuper : garder **fn**, choisir avec la **molette** (croquette, jouer, câlin), puis appuyer sur **espace** sans lâcher fn.
+- Pour s'en occuper : garder **fn**, choisir avec la **molette** (croquette, jouer, câlin), puis relâcher **fn**. Pour ne rien faire, relâcher sur « Annuler ».
 - Il a faim ou s'ennuie seulement quand elle travaille, et il ne meurt jamais. Il grandit avec les jours.
 - Il s'endort quand elle s'arrête de taper.
 
